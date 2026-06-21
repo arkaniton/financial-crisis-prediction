@@ -1,5 +1,11 @@
 # financial-crisis-prediction
 
+> **⚠️ Archived — synthetic-data sandbox.** This repo runs on *synthetic* data that
+> only mimics the distribution of real Rosstat/FNS reports; the metrics are illustrative,
+> not empirical. For the same problem done on **real** firm-level data (open RFSD
+> database, with structural-break tests and a backtested forecast), see the maintained
+> flagship: **[rfsd-construction-distress](https://github.com/arkaniton/rfsd-construction-distress)**.
+
 ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4+-orange.svg)
