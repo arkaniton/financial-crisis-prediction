@@ -1,10 +1,12 @@
 # financial-crisis-prediction
 
-> **⚠️ Archived — synthetic-data sandbox.** This repo runs on *synthetic* data that
-> only mimics the distribution of real Rosstat/FNS reports; the metrics are illustrative,
-> not empirical. For the same problem done on **real** firm-level data (open RFSD
-> database, with structural-break tests and a backtested forecast), see the maintained
-> flagship: **[rfsd-construction-distress](https://github.com/arkaniton/rfsd-construction-distress)**.
+> **⚠️ В архиве — песочница на синтетических данных.** Репозиторий работает на *синтетических*
+> данных, которые лишь имитируют распределение реальных отчётов Росстата/ФНС; метрики
+> иллюстративные, а не эмпирические. Та же задача на **реальных** данных по компаниям
+> (открытая база RFSD, с тестами на структурные сломы и бэктестом прогноза) — в актуальном
+> флагмане: **[rfsd-construction-distress](https://github.com/arkaniton/rfsd-construction-distress)**.
+>
+> *(README ниже оставлен на английском как есть — проект архивный.)*
 
 ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
